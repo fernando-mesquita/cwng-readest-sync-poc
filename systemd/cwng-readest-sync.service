@@ -1,0 +1,7 @@
+[Unit]
+Description=CWNG-Readest Sync (books tagged @readest)
+
+[Service]
+Type=oneshot
+TimeoutStartSec=30min
+ExecStart=/usr/bin/podman run --rm --network container:cwng --secret cwng-readest-password,target=cwng-password,mode=0400 --env CWNG_PASSWORD_FILE=/run/secrets/cwng-password -v %h/example-library:/library:ro -v %h/example-sync-state:/state:Z cwng-readest-sync:0.4.4 reconcile --apply
