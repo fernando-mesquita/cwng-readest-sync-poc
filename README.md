@@ -1,8 +1,10 @@
-# CWNG–Readest Sync — reference implementation
+# CWNG–Readest Sync — Proof of Concept
 
-An independent, self-hosted Python bridge between [Calibre-Web NextGen](https://github.com/new-usemame/Calibre-Web-NextGen) (CWNG) and [Readest](https://github.com/readest/readest). This public reference snapshot is based on bridge **0.4.4**. It is not an official integration or a supported production release.
+An independent, self-hosted Python bridge between [Calibre-Web NextGen](https://github.com/new-usemame/Calibre-Web-NextGen) (CWNG) and [Readest](https://github.com/readest/readest). This independent, experimental proof of concept (PoC) is based on bridge **0.4.4**. It is not an official integration or a supported production release.
 
-The goal is to demonstrate a practical interoperability approach, without modifying either application or requiring the Calibre Desktop plugin.
+The goal is to demonstrate the feasibility of library synchronization and bidirectional annotation interoperability through the existing APIs, without modifying either application or requiring the Calibre Desktop plugin.
+
+This repository is shared for technical review and upstream collaboration. It does not propose a separate product or commit to ongoing maintenance, support, updates or future compatibility. The upstream projects may independently evaluate or adapt the approach.
 
 ## How it works
 
@@ -22,7 +24,7 @@ python3 bridge.py --help
 podman build -f Containerfile -t cwng-readest-sync:0.4.4 .
 ```
 
-Tests use synthetic books and mocked API responses; they are not a live integration certification. See [architecture](ARCHITECTURE.md), [example setup](SETUP.md) and [upstream provenance](UPSTREAM.md). Use disposable accounts and an example library if performing integration tests. Reconciliation without `--apply` can still access APIs, refresh sessions and write local reports.
+The offline suite contains 93 tests using synthetic books and mocked API responses; they are not a live integration certification. See [architecture](ARCHITECTURE.md), [example setup](SETUP.md) and [upstream provenance](UPSTREAM.md). Use disposable accounts and an example library if performing integration tests. Reconciliation without `--apply` can still access APIs, refresh sessions and write local reports.
 
 ## Scope and caveats
 

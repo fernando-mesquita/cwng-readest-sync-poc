@@ -1,6 +1,6 @@
 # Isolated example setup
 
-Review the source and run the offline tests first. These instructions are for a disposable library and account, not an existing production environment.
+Review the source and run the offline tests first. These instructions demonstrate the experimental proof of concept using a disposable library and account, not an existing production environment. They are not a production deployment or support guide.
 
 Build locally with Podman:
 

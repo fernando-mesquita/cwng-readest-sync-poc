@@ -1,5 +1,7 @@
 # Architecture
 
+This document describes the experimental proof of concept based on bridge 0.4.4. The architecture and observed API contracts are provided for technical review and possible upstream adaptation, not as a supported integration contract.
+
 ```text
 Optional systemd timer -> ephemeral Podman container
   bridge.py reconcile [--apply]
