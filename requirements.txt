@@ -1,0 +1,2 @@
+# Runtime v0.4.4: exclusivamente biblioteca padrão Python 3.12.
+# Não instalar pacotes pip; este manifesto explicita ausência de dependências.

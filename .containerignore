@@ -1,0 +1,9 @@
+# A imagem só precisa dos seis módulos copiados pelo Containerfile.
+**
+!bridge.py
+!api.py
+!wire.py
+!reading_sync.py
+!epub_identity.py
+!desired.py
+!Containerfile
