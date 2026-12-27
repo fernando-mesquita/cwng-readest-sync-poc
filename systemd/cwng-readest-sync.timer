@@ -1,0 +1,10 @@
+[Unit]
+Description=Sincronizar CWNG e Readest a cada 15 minutos
+
+[Timer]
+OnCalendar=*:0/15
+Persistent=true
+Unit=cwng-readest-sync.service
+
+[Install]
+WantedBy=timers.target
